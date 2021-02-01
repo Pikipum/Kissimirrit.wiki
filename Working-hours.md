@@ -3,6 +3,7 @@
 * Salla
 * I added code to the project that reads the corpus file and creates a list of the articles in it
 
+
 * 1.2.
 * working time: ~2h
 * Salla
