@@ -7,3 +7,8 @@
 - 45 min
 - Erol
 - Made the program run in loop.
+
+- 4.2.
+- 1,5 h
+- Erol
+- Incorporated the tutorial code with previous code.
