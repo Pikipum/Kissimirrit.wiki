@@ -12,3 +12,8 @@
 * working time: 0,5h
 * Salla
 * Fixed the way the program prints the names of the matching documents. Also tried to figure out how to print only the first one or two sentences, but did not quite succeed at that so now it just prints the name and first line of each article.
+***
+* 5.2.
+* working time: 2h
+* Salla
+* I changed the program to use boolean search if there are any boolean operators in the query, and otherwise choose the tf-idf based search. I also added a function that returns a dictionary of stemmed versions of the documents. 
