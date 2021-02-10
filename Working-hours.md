@@ -39,3 +39,7 @@
 * Added functionality to search stemmed or unstemmed documents via quotation marks
 * Added comments about the added functions
 ***
+* 10.2.
+* working time: 3h
+* Salla
+* I updated the program to stem each word in a multi-word query. I also added functionality to allow mixing both stemming and exact matches in a single query.
