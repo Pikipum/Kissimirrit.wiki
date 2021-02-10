@@ -13,6 +13,11 @@
 * Salla
 * Fixed the way the program prints the names of the matching documents. Also tried to figure out how to print only the first one or two sentences, but did not quite succeed at that so now it just prints the name and first line of each article.
 ***
+* 3.2.
+* Working Time: 0,5h
+* Markus
+* Added functionality to ask the user for input
+***
 * 5.2.
 * working time: 2h
 * Salla
@@ -22,3 +27,15 @@
 * working time: 1h
 * Salla
 * Updated the program to recognize and find multi-word phrases when using the tf-idf based search.
+***
+* 10.2
+* Working Time : 4h
+* Markus
+* Added functionality to deal with quotation marks in query
+* Added functionality to stem the query
+* Added tfidf vectorizer and matrix for the stemmed document
+* Modified search_wikicorpus() to deal with stemmed or unstemmed requests
+* Modified check_for_unknown_words() to deal with stemmed or unstemmed requests
+* Added functionality to search stemmed or unstemmed documents via quotation marks
+* Added comments about the added functions
+***
