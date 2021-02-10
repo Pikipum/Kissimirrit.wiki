@@ -17,3 +17,8 @@
 * working time: 2h
 * Salla
 * I changed the program to use boolean search if there are any boolean operators in the query, and otherwise choose the tf-idf based search. I also added a function that returns a dictionary of stemmed versions of the documents. 
+***
+* 9.2.
+* working time: 1h
+* Salla
+* Updated the program to recognize and find multi-word phrases when using the tf-idf based search.
