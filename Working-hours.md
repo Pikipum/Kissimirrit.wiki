@@ -43,3 +43,8 @@
 * working time: 3h
 * Salla
 * I updated the program to stem each word in a multi-word query. I also added functionality to allow mixing both stemming and exact matches in a single query.
+***
+* 12.2.
+* working time: 1,5h
+* Salla
+* Made some changes so that the program reads the corpus file and feeds the search results into the HTML UI. This doesn't work for all kinds of queries just yet though.
