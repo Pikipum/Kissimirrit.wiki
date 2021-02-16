@@ -48,3 +48,8 @@
 * working time: 1,5h
 * Salla
 * Made some changes so that the program reads the corpus file and feeds the search results into the HTML UI. This doesn't work for all kinds of queries just yet though.
+***
+* 15.2.
+* working time: 2h
+* Salla
+* Fixed the error (at least partially) where the program crashed if it was given a multi-word query. Also updated the program to print the error message when there is an unknown word in the query instead of just crashing. 
