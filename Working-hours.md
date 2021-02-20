@@ -52,4 +52,12 @@
 * 15.2.
 * working time: 2h
 * Salla
-* Fixed the error (at least partially) where the program crashed if it was given a multi-word query. Also updated the program to print the error message when there is an unknown word in the query instead of just crashing. 
+* Fixed the error (at least partially) where the program crashed if it was given a multi-word query. Also updated the program to print the error message when there is an unknown word in the query instead of just crashing.
+***
+* 19.-20.2.
+* working time: 4h
+* Erol
+* Joined the three dictionary-building loops in a single for-loop.
+* Joined the two loops in search() -function together and made that loop to check for unknown words. Modified the check_for_unknown_words() accordingly.
+* Changed the way how the program reads the file to "open...as".
+* Changed the exception handling to "SyntaxError".
