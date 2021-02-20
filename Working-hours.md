@@ -59,5 +59,5 @@
 * Erol
 * Joined the three dictionary-building loops in a single for-loop.
 * Joined the two loops in search() -function together and made that loop to check for unknown words. Modified the check_for_unknown_words() accordingly.
-* Changed the way how the program reads the file to "open...as".
+* Changed the way how the program reads the file to "with open...as".
 * Changed the exception handling to "SyntaxError".
