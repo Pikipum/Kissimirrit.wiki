@@ -62,3 +62,8 @@
 * Changed the way how the program reads the file to "with open...as".
 * Changed the tokenization to NLTK tokenizer.
 * Changed the exception handling to "SyntaxError".
+***
+* 22.2.
+* working time: 2h
+* Salla
+* Fixed the problem of showing the plot in the HTML page. Also removed the separate dictionary and vectorizer for stemmed queries, so now all queries use the same vectorizer and document dictionary.
