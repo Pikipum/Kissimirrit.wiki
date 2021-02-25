@@ -54,6 +54,11 @@
 * Salla
 * Fixed the error (at least partially) where the program crashed if it was given a multi-word query. Also updated the program to print the error message when there is an unknown word in the query instead of just crashing.
 ***
+* 18.2
+* Working time: 2h
+* Markus
+* Created a bar plot for the search results and their scores. 
+***
 * 19.-20.2.
 * working time: 4h
 * Erol
@@ -72,3 +77,11 @@
 * working time: 1-2h
 * Salla
 * Fixed a bug where the plot image was shown in the HMTL page even before any queries were made. Also modified the layout of the UI to make it look a bit nicer.
+***
+* 25.2
+* Working time: 1h
+* Markus
+* Added twitter corpus into corpus folder
+* Added functionality to read the corpus and save the contents
+* Added some instructions on how the corpus is structured
+***
