@@ -67,3 +67,8 @@
 * working time: 2h
 * Salla
 * Fixed the problem of showing the plot in the HTML page. Also removed the separate dictionary and vectorizer for stemmed queries, so now all queries use the same vectorizer and document dictionary.
+***
+* 24.4.
+* working time: 1-2h
+* Salla
+* Fixed a bug where the plot image was shown in the HMTL page even before any queries were made. Also modified the layout of the UI to make it look a bit nicer.
