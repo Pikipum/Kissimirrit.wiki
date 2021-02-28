@@ -85,3 +85,9 @@
 * Added functionality to read the corpus and save the contents
 * Added some instructions on how the corpus is structured
 ***
+* 28.2.
+* working time: 2h
+* Salla
+* Added a dropdown menu that shows all the languages found in the corpus and modified the layout a bit
+* Moved the calling of the main() function outside of the search() function, so that it's only called once and not every time a query is made (I think this is what made the app so slow)
+***
