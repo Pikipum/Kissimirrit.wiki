@@ -91,3 +91,8 @@
 * Added a dropdown menu that shows all the languages found in the corpus and modified the layout a bit
 * Moved the calling of the main() function outside of the search() function, so that it's only called once and not every time a query is made (I think this is what made the app so slow)
 ***
+* 1.3.
+* working time: 3h
+* Salla
+* Added a dictionary that has the languages of the tweets (identified by the langid tool) as keys and the tweets' IDs as values
+* Modified the language selection in the HTML page, so now it lets you select the language you want to use in the query
