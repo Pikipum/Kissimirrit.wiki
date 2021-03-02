@@ -96,3 +96,8 @@
 * Salla
 * Added a dictionary that has the languages of the tweets (identified by the langid tool) as keys and the tweets' IDs as values
 * Modified the language selection in the HTML page, so now it lets you select the language you want to use in the query
+***
+* 2.3.
+* working time: 1-2h
+* Salla
+* Added functionality to extract themes from search results
