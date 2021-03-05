@@ -101,3 +101,11 @@
 * working time: 1-2h
 * Salla
 * Added functionality to extract themes from search results
+***
+* 5.3.
+* working time: 2h
+* Salla
+* created stemmed versions of the tweets for stemmed queries
+* multi-word queries should work now (not happy with the solution but ran out of time and energy before I could figure out a better way to do it)
+* modified the HTML layout a bit so that everything shows properly
+***
