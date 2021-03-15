@@ -109,3 +109,8 @@
 * multi-word queries should work now (not happy with the solution but ran out of time and energy before I could figure out a better way to do it)
 * modified the HTML layout a bit so that everything shows properly
 ***
+* 14.3
+* Working time: 2h
+* Markus
+* Created a readme file with instructions on how to use the program.
+***
