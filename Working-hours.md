@@ -102,12 +102,22 @@
 * Salla
 * Added functionality to extract themes from search results
 ***
+* 3.3.
+* Working time: 1h
+* Erol
+* Added a new plot
+***
 * 5.3.
 * working time: 2h
 * Salla
 * created stemmed versions of the tweets for stemmed queries
 * multi-word queries should work now (not happy with the solution but ran out of time and energy before I could figure out a better way to do it)
 * modified the HTML layout a bit so that everything shows properly
+***
+* 8.-9.3.
+* Working time: ~5h
+* Erol
+* Process the data according to selected language (by modifying the dataset & stemming process) & changed what information will be shown (full tweets in the list, country & date in the 1. plot)
 ***
 * 14.3
 * Working time: 2h
