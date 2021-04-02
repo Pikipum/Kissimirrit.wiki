@@ -124,3 +124,9 @@
 * Markus
 * Created a readme file with instructions on how to use the program.
 ***
+* 2.4
+* Working time: 1h
+* Erol
+* Modified the html so that language choice will be submitted automatically.
+* Modified the code so that if no words were found, the used language will always be included in the message.
+***
